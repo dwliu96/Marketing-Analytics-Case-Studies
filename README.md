@@ -10,11 +10,11 @@ The projects explore how organizations can use analytical tools, performance met
 
 ## Case Studies
 
-The three original papers are organized below by topic and assignment. The PDF files are prepared for upload to `case-studies/`.
+The three original papers are available below by topic and assignment. Each PDF preserves the original submitted document.
 
 ### 1. Marketing Analytics Strategy and Tool Evaluation
 
-**Assignment 2 — October 12, 2026** | `case-studies/01_marketing_analytics_strategy.pdf`
+**Assignment 2 — October 12, 2026** | [Read original paper (PDF)](case-studies/01_marketing_analytics_strategy.pdf)
 
 A business case study examining Danny's Definitely Fictional Store (DDFS), a hypothetical e-commerce retailer experiencing challenges with fragmented data and marketing performance measurement.
 
@@ -30,7 +30,7 @@ The recommended solution combines Google Analytics 4 for website and customer be
 
 ### 2. A/B Testing Project Proposal
 
-**Assignment 4 — November 2, 2026** | `case-studies/02_ab_testing_project_proposal.pdf`
+**Assignment 4 — November 2, 2026** | [Read original paper (PDF)](case-studies/02_ab_testing_project_proposal.pdf)
 
 A project proposal for evaluating the effectiveness of a redesigned e-commerce landing page using an existing public dataset containing 294,478 observations.
 
@@ -48,7 +48,7 @@ The proposed analytical workflow includes:
 
 ### 3. Landing Page Button Placement: Experimental Design
 
-**Assignment 5 — November 16, 2026** | `case-studies/03_landing_page_experimental_design.pdf`
+**Assignment 5 — November 16, 2026** | [Read original paper (PDF)](case-studies/03_landing_page_experimental_design.pdf)
 
 A proposed controlled experiment investigating whether moving a purchase button to a more prominent position on an e-commerce landing page could improve conversion rates.
 
